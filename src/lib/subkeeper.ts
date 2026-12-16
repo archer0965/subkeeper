@@ -20,7 +20,6 @@ export const SUBKEEPER = {
     { name: "NovaStore", href: "https://novastore-omega.vercel.app" },
     { name: "拓脈預約", href: "https://taiwanbiz.vercel.app" },
     { name: "Nova商譽寶", href: "https://paycheck.com.de/novashield" },
-    { name: "拓維空間", href: "https://novadimension.vercel.app" },
   ],
 } as const;
 
