@@ -10,9 +10,14 @@ export function AuthGate() {
       <p className="text-xs font-semibold tracking-wide text-teal-300/90">
         拓新雲端 NovaOS
       </p>
-      <h1 className="mt-2 text-3xl font-semibold tracking-tight text-white">
-        {SUBKEEPER.name}
-      </h1>
+      <div className="mt-2 flex flex-wrap items-center gap-2">
+        <h1 className="text-3xl font-semibold tracking-tight text-white">
+          {SUBKEEPER.name}
+        </h1>
+        <span className="rounded-full border border-teal-400/30 bg-teal-400/10 px-2.5 py-0.5 text-xs font-semibold text-teal-200">
+          永久免費
+        </span>
+      </div>
       <p className="mt-3 text-sm leading-relaxed text-slate-400">
         智慧訂閱管理 × 雲端助手：把影音、軟體、雲端等訂閱集中一處，自動換算每月／每年開銷，並在扣款日前提醒你。永久免費；使用 NovaOS
         帳號登入後，資料雲端保存、換裝置也能讀取。
